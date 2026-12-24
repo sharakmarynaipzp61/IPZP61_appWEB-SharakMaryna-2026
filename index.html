@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ветеринарна клініка «Лапка»</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Marck+Script&display=swap"
+      rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Верхня панель сайту -->
+    <header>
+
+        <div class="logo">
+            <i class="fa-solid fa-paw"></i>
+            <div>
+                <h1>Лапка</h1>
+                <p>Ветеринарна клініка</p>
+            </div>
+        </div>
+
+        <!-- Навігаційне меню -->
+        <nav>
+    <a href="index.html">Головна</a>
+    <a href="services.html">Послуги</a>
+    <a href="doctors.html">Лікарі</a>
+    <a href="appointment.html">Запис на прийом</a>
+    <a href="about.html">Про нас</a>
+    <a href="contacts.html">Контакти</a>
+    <a href="cabinet.html">
+        <i class="fa-solid fa-circle-user"></i>
+    </a>
+</nav>
+
+    </header>
+
+    <!-- Основна частина сайту -->
+    <main>
+<!-- Фотографія домашніх улюбленців -->
+<img src="Images/pets.png"
+     alt="Собака та котик"
+     class="pets-photo">
+     <!-- Рекламний слоган клініки -->
+<div class="hero-slogan">
+    Турбота про здоров’я<br>
+    ваших улюбленців
+    <i class="fa-regular fa-heart"></i>
+</div>
+        <div class="paw">
+
+            <button class="toe toe1"
+            onclick="location.href='appointment.html'">
+                <span class="claw" aria-hidden="true"></span>
+                <span>
+                    <i class="fa-regular fa-calendar-check"></i>
+                    Запис на прийом
+                </span>
+            </button>
+
+            <button class="toe toe2"
+            onclick="location.href='services.html'">
+                <span class="claw" aria-hidden="true"></span>
+                <span>
+                    <i class="fa-solid fa-notes-medical"></i>
+                    Послуги
+                </span>
+            </button>
+
+            <button class="toe toe3"
+        onclick="location.href='doctors.html'">
+                <span class="claw" aria-hidden="true"></span>
+                <span>
+                    <i class="fa-solid fa-stethoscope"></i>
+                    Лікарі
+                </span>
+            </button>
+
+            <button class="toe toe4"
+        onclick="location.href='cabinet.html'">
+                <span class="claw" aria-hidden="true"></span>
+                <span>
+                    <i class="fa-regular fa-user"></i>
+                    Особистий кабінет
+                </span>
+            </button>
+
+            <!-- Центральна подушечка -->
+            <div class="paw-pad">
+                <h2>Лапка</h2>
+                <p>Турбота з любов'ю</p>
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- Нижня панель сайту -->
+    <footer id="contacts">
+        <p>© 2026 Ветеринарна клініка «Лапка»</p>
+        <p>Графік роботи: щоденно 09:00–20:00</p>
+        <p>Контакти</p>
+    </footer>
+
+</body>
+</html>

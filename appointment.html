@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Запис на прийом — Лапка</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Лапка</h1>
+        <p>Ветеринарна клініка</p>
+        <nav>
+    <a href="index.html">Головна</a>
+    <a href="services.html">Послуги</a>
+    <a href="doctors.html">Лікарі</a>
+    <a href="appointment.html">Запис на прийом</a>
+    <a href="about.html">Про нас</a>
+    <a href="contacts.html">Контакти</a>
+    <a href="cabinet.html">
+        <i class="fa-solid fa-circle-user"></i>
+    </a>
+</nav>
+    </header>
+
+    <section class="appointment">
+        <h2>Запис на прийом</h2>
+
+        <form onsubmit="event.preventDefault(); alert('Демонстраційну форму заповнено!');">
+
+            <label for="owner">ПІБ власника:</label>
+            <input type="text" id="owner" name="owner" required>
+
+            <label for="phone">Номер телефону:</label>
+            <input type="tel" id="phone" name="phone" required>
+
+            <label for="pet">Кличка тварини:</label>
+            <input type="text" id="pet" name="pet" required>
+
+            <label for="animal">Вид тварини:</label>
+            <select id="animal" name="animal" required>
+                <option value="">Оберіть вид тварини</option>
+                <option>Кіт</option>
+                <option>Собака</option>
+                <option>Інша тварина</option>
+            </select>
+
+            <label for="date">Дата прийому:</label>
+            <input type="date" id="date" name="date" required>
+
+            <label for="time">Час прийому:</label>
+            <input type="time" id="time" name="time" required>
+
+            <label for="comment">Причина звернення:</label>
+            <textarea id="comment" name="comment" rows="4"></textarea>
+
+            <button type="submit">Записатися</button>
+
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 Ветеринарна клініка «Лапка»</p>
+        <p>Щоденно 09:00–20:00</p>
+    </footer>
+
+</body>
+</html>
